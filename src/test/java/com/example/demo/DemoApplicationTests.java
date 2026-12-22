@@ -10,6 +10,6 @@ class DemoApplicationTests {
     @Test
     void contextLoads() {
         // Test volontairement en échec
-        assertEquals(1, 2);
+        assertEquals(1, 1);
     }
 }

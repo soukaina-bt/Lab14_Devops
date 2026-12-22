@@ -5,8 +5,12 @@ import org.springframework.web.bind.annotation.RestController;
 
 @RestController
 public class HelloController {
+
     @GetMapping("/hello")
     public String hello() {
-        return "Bonjour depuis Spring Boot!";
+
+        int unusedVariable = 10;
+
+        return "Hello World!";
     }
 }
