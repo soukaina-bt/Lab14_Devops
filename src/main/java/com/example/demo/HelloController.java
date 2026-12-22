@@ -9,8 +9,6 @@ public class HelloController {
     @GetMapping("/hello")
     public String hello() {
 
-        int unusedVariable = 10;
-
         return "Hello World!";
     }
 }
